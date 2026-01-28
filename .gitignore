@@ -1,0 +1,24 @@
+# IntelliJ / Android Studio
+*.iml
+.idea/
+.idea/**
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Android
+/captures
+.externalNativeBuild/
+.cxx/
+
+# Logs
+*.log
